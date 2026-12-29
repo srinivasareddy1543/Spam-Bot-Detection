@@ -1,0 +1,25 @@
+{
+    "class_distribution": {
+        "social_spambot": {
+            "count": 4912,
+            "percentage": 29.918382263369477
+        },
+        "fake_follower": {
+            "count": 3987,
+            "percentage": 24.284322085515896
+        },
+        "genuine_user": {
+            "count": 3943,
+            "percentage": 24.016323547326106
+        },
+        "traditional_spambot": {
+            "count": 3476,
+            "percentage": 21.171884516993543
+        },
+        "unknown": {
+            "count": 100,
+            "percentage": 0.6090875867949811
+        }
+    },
+    "total_samples": 16418
+}

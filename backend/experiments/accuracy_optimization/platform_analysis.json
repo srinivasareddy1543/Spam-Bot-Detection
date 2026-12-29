@@ -1,0 +1,54 @@
+{
+    "existing_model_evaluation": {
+        "twitter_only": {
+            "accuracy": 0.244,
+            "precision": 0.4736111111111111,
+            "recall": 0.51625,
+            "f1": 0.43017199513262505
+        },
+        "instagram_only": {
+            "accuracy": 0.32,
+            "precision": 0.3333333333333333,
+            "recall": 0.10666666666666667,
+            "f1": 0.16161616161616163
+        },
+        "combined": {
+            "accuracy": 0.25666666666666665,
+            "precision": 0.47867647058823526,
+            "recall": 0.524,
+            "f1": 0.4224249708624709
+        }
+    },
+    "cross_validation_separate_vs_combined": {
+        "separate_models": {
+            "twitter": {
+                "accuracy": 0.98,
+                "precision": 0.9451581027667985,
+                "recall": 0.875,
+                "f1": 0.8870431893687707
+            },
+            "instagram": {
+                "accuracy": 1.0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+            }
+        },
+        "combined_model": {
+            "twitter_subset": {
+                "accuracy": 0.984,
+                "precision": 0.9323863636363636,
+                "recall": 0.9118421052631578,
+                "f1": 0.9193997217253032
+            },
+            "instagram_subset": {
+                "accuracy": 1.0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0
+            }
+        }
+    },
+    "separate_outperforms_combined": false,
+    "recommendation": "A combined model is recommended because it leverages cross-platform features effectively and performs comparably or better than separate models."
+}

@@ -1,0 +1,2409 @@
+{
+    "total_sampled": 200,
+    "suspected_incorrect_count": 7,
+    "estimated_label_noise_pct": 3.5000000000000004,
+    "noise_threshold_pct": 5.0,
+    "label_noise_exceeded": false,
+    "sampled_accounts": [
+        {
+            "user_id": "2354453778",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "47708690",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.44,
+            "probabilities": {
+                "fake_follower": 0.54,
+                "genuine_user": 0.44,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "531226608",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1128394315",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "602758496",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.26,
+            "probabilities": {
+                "fake_follower": 0.48,
+                "genuine_user": 0.26,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.26
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1484793769",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.94,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2359841018",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2361513006",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1954448478",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.62,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.62,
+                "social_spambot": 0.1,
+                "traditional_spambot": 0.28
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "83585169",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.94,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "829400054",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.84,
+                "genuine_user": 0.14,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "286543",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.62,
+            "probabilities": {
+                "fake_follower": 0.38,
+                "genuine_user": 0.62,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2348138022",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1368519996",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "227811080",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.82,
+            "probabilities": {
+                "fake_follower": 0.08,
+                "genuine_user": 0.1,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.82
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "425840466",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.98,
+                "genuine_user": 0.02,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "578904059",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.18,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.18,
+                "social_spambot": 0.5,
+                "traditional_spambot": 0.32
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "531139427",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.06,
+                "social_spambot": 0.94,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2357498256",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "531150104",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2360924720",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2572179229",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "468061975",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.98,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "19121759",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.02,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.98
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2357085956",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "230081713",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2384185177",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "317296274",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.68,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.68,
+                "social_spambot": 0.26,
+                "traditional_spambot": 0.06
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "256375885",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.12,
+                "genuine_user": 0.04,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.84
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "480715104",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.94,
+                "genuine_user": 0.06,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "360742811",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.02,
+                "social_spambot": 0.98,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "454919703",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.8,
+            "probabilities": {
+                "fake_follower": 0.14,
+                "genuine_user": 0.06,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.8
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "3089696867",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.12,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.12,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.86
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "23808818",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.96,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "538911422",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2378500346",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "435327100",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.72,
+            "probabilities": {
+                "fake_follower": 0.72,
+                "genuine_user": 0.14,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.14
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "84214494",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.74,
+            "probabilities": {
+                "fake_follower": 0.74,
+                "genuine_user": 0.08,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.18
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "796144921",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.88,
+            "probabilities": {
+                "fake_follower": 0.88,
+                "genuine_user": 0.1,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "3015346510",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.84,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.16
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2357842711",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1176253664",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1174357490",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616227562",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2384191652",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "370098498",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.3,
+            "probabilities": {
+                "fake_follower": 0.3,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.7
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2358617192",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "214066953",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.08,
+            "probabilities": {
+                "fake_follower": 0.78,
+                "genuine_user": 0.14,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.08
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "2356453915",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "111054613",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.54,
+            "probabilities": {
+                "fake_follower": 0.46,
+                "genuine_user": 0.54,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1176318060",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.98,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "3018833249",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.92,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.06
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1175835961",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2383018232",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "102795666",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.02,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.92
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2377253978",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "407770732",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2370629820",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "466308638",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "314160535",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.98
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1347167636",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616512844",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "144748986",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.82,
+            "probabilities": {
+                "fake_follower": 0.1,
+                "genuine_user": 0.04,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.82
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "585439502",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.64,
+            "probabilities": {
+                "fake_follower": 0.64,
+                "genuine_user": 0.36,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "373579998",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.76,
+            "probabilities": {
+                "fake_follower": 0.76,
+                "genuine_user": 0.22,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1321364888",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.92,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "3033858666",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.84,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.16
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "846108068",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.44,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.06,
+                "social_spambot": 0.5,
+                "traditional_spambot": 0.44
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "103408973",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.9,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.1,
+                "traditional_spambot": 0.9
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616308801",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1208944405",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.98,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "595827319",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.88,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.88,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.08
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "797282894",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "202555952",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.9,
+            "probabilities": {
+                "fake_follower": 0.9,
+                "genuine_user": 0.1,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "325789799",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1175044778",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "57573169",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.48,
+            "probabilities": {
+                "fake_follower": 0.32,
+                "genuine_user": 0.48,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.18
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "188213023",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2350533637",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1128356431",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1174529258",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "405390450",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.98,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "619418971",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.98,
+                "genuine_user": 0.02,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "53781542",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "557910814",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.96,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "195188594",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "62488487",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2357907529",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "888376710",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.98,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "602182097",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.96,
+                "genuine_user": 0.04,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2363607110",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "467066531",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "548727018",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.96,
+                "genuine_user": 0.04,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616799347",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2212988167",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.98,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "84838434",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.2,
+            "probabilities": {
+                "fake_follower": 0.8,
+                "genuine_user": 0.2,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2380888711",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "383145557",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.14,
+            "probabilities": {
+                "fake_follower": 0.82,
+                "genuine_user": 0.14,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.04
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "2370674089",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "61991575",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "54552304",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "607937852",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.04,
+            "probabilities": {
+                "fake_follower": 0.96,
+                "genuine_user": 0.04,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "43573115",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.02,
+                "genuine_user": 0.96,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616758171",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "467204135",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "618499240",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616304457",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "223329964",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.04,
+                "genuine_user": 0.02,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.94
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2358260485",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "516737722",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.94,
+                "genuine_user": 0.06,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "621960147",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "278082770",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.14,
+                "genuine_user": 0.02,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.84
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "3092750592",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.98,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1130539062",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "308151060",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.66,
+            "probabilities": {
+                "fake_follower": 0.66,
+                "genuine_user": 0.34,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2312368014",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1175782370",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2357110261",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "336713356",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.08,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.92
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "17242852",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2351639844",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "579805979",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1736045779",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.94,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "16459227",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.98,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2271281280",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "29552151",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "282523842",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.34,
+            "probabilities": {
+                "fake_follower": 0.62,
+                "genuine_user": 0.34,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.04
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "456357565",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.96,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "569548749",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.08,
+                "traditional_spambot": 0.92
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2351868384",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2356925899",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "44850701",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.84,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.1
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "197323804",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616450851",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "18473173",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.96,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1174631851",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "40010436",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.02,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.98
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2994255158",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.14,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.14,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.86
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "241347721",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "406923780",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.32,
+            "probabilities": {
+                "fake_follower": 0.68,
+                "genuine_user": 0.32,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2362057512",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1554594109",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2384763679",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "443896569",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.22,
+            "probabilities": {
+                "fake_follower": 0.78,
+                "genuine_user": 0.22,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2352405937",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "181225107",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.9,
+            "probabilities": {
+                "fake_follower": 0.1,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.9
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "80175482",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.8,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.14,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.8
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1213549526",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.58,
+            "probabilities": {
+                "fake_follower": 0.58,
+                "genuine_user": 0.0,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.36
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2375511421",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.02,
+                "social_spambot": 0.98,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "3018133003",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.92,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.08
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616302336",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2351227262",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "457000046",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "337653685",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.0,
+            "probabilities": {
+                "fake_follower": 0.7,
+                "genuine_user": 0.3,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "622545293",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1176174571",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2402411230",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1174581626",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.94,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.06
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "23272942",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "250851165",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.84,
+            "probabilities": {
+                "fake_follower": 0.84,
+                "genuine_user": 0.16,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2697793964",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "570605480",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.02,
+                "social_spambot": 0.98,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "23224612",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "175335285",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "635863952",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.04,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.96
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1012081039",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.98,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2343251887",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "195048609",
+            "true_label": "social_spambot",
+            "true_label_probability": 0.82,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.1,
+                "social_spambot": 0.82,
+                "traditional_spambot": 0.08
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "56212595",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "36897295",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.96,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.96,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2362432279",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "6296742",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "74838739",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1176329052",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "932014148",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2375961632",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "19753816",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2364796801",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "1014830304",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.98,
+                "genuine_user": 0.02,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2728477495",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.94,
+                "social_spambot": 0.06,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2377981951",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "169476725",
+            "true_label": "genuine_user",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 1.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616224374",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2356711082",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "56336047",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.2,
+            "probabilities": {
+                "fake_follower": 0.8,
+                "genuine_user": 0.2,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2382889747",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2372450508",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2360728478",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.98,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": true
+        },
+        {
+            "user_id": "714550385",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.98,
+                "social_spambot": 0.02,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "2358203384",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "424273053",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.68,
+            "probabilities": {
+                "fake_follower": 0.68,
+                "genuine_user": 0.28,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.04
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "384195951",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.94,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.94,
+                "social_spambot": 0.04,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "435045600",
+            "true_label": "genuine_user",
+            "true_label_probability": 0.78,
+            "probabilities": {
+                "fake_follower": 0.2,
+                "genuine_user": 0.78,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.02
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "56216432",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 0.98,
+            "probabilities": {
+                "fake_follower": 0.02,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.98
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "620350001",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "41140861",
+            "true_label": "traditional_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 1.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "456996845",
+            "true_label": "social_spambot",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 0.0,
+                "genuine_user": 0.0,
+                "social_spambot": 1.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "407964674",
+            "true_label": "fake_follower",
+            "true_label_probability": 0.92,
+            "probabilities": {
+                "fake_follower": 0.92,
+                "genuine_user": 0.08,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "618393696",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        },
+        {
+            "user_id": "616205288",
+            "true_label": "fake_follower",
+            "true_label_probability": 1.0,
+            "probabilities": {
+                "fake_follower": 1.0,
+                "genuine_user": 0.0,
+                "social_spambot": 0.0,
+                "traditional_spambot": 0.0
+            },
+            "suspected_incorrect": false
+        }
+    ]
+}

@@ -1,0 +1,210 @@
+{
+    "elonmusk": {
+        "platform": "twitter",
+        "category": "Genuine Users",
+        "raw_prediction": "traditional_spambot",
+        "raw_confidence": 0.7177639745562536,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.5383,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.5383,
+        "shap_factors": [
+            {
+                "feature": "account_age_days",
+                "contribution": 0.39077089262583586
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.28415087902326963
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.2133368020891525
+            }
+        ]
+    },
+    "OpenAI": {
+        "platform": "twitter",
+        "category": "Organizations",
+        "raw_prediction": "traditional_spambot",
+        "raw_confidence": 0.7981919551188631,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.5986,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.5986,
+        "shap_factors": [
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.19564377361589125
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.11331964763162654
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.10074598666135906
+            }
+        ]
+    },
+    "nasa": {
+        "platform": "twitter",
+        "category": "Organizations",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.9037586973653398,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.6778,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.6778,
+        "shap_factors": [
+            {
+                "feature": "account_age_days",
+                "contribution": -0.12117874046172027
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.012415842372018754
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": -0.005696022484867894
+            }
+        ]
+    },
+    "github": {
+        "platform": "twitter",
+        "category": "Organizations",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.8612360370046728,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.6459,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.6459,
+        "shap_factors": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.16739119778122624
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": -0.1399450721287134
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.029178369878591015
+            }
+        ]
+    },
+    "WhiteHouse": {
+        "platform": "twitter",
+        "category": "Government",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.8308376761424175,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.4362,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.4362,
+        "shap_factors": [
+            {
+                "feature": "account_age_days",
+                "contribution": -0.25554701454468104
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.22454675687424455
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.02596697767972267
+            }
+        ]
+    },
+    "cristiano": {
+        "platform": "instagram",
+        "category": "Influencers",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.9151135041868732,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.4804,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.4804,
+        "shap_factors": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.22646739777906227
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": -0.18729871585965013
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.02314951174187283
+            }
+        ]
+    },
+    "humansofny": {
+        "platform": "instagram",
+        "category": "Influencers",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.7403852093523843,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.3887,
+        "analyst_review_status": true,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.3887,
+        "shap_factors": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.41141013936676335
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": -0.21866230830465183
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.015644475823982654
+            }
+        ]
+    },
+    "natgeo": {
+        "platform": "instagram",
+        "category": "Organizations",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.6344110578475116,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "calibrated_confidence": 0.3331,
+        "analyst_review_status": true,
+        "risk_level": "Needs Analyst Review",
+        "prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "confidence": 0.3331,
+        "shap_factors": [
+            {
+                "feature": "account_age_days",
+                "contribution": -0.16267255987735416
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.10289180331460727
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.0868787712598734
+            }
+        ]
+    }
+}

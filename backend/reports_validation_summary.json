@@ -1,0 +1,139 @@
+{
+  "success": true,
+  "total_attempted": 5,
+  "total_successful": 5,
+  "details": [
+    {
+      "account": "@elonmusk",
+      "investigation_id": "4f3a2753-12e6-47ce-bf77-9448a007db5e",
+      "prediction": "fake_follower",
+      "confidence": 0.5129,
+      "risk_level": "Needs Analyst Review",
+      "success": true
+    },
+    {
+      "account": "@OpenAI",
+      "investigation_id": "909df116-2b0c-4712-b431-3ff618d00fcf",
+      "prediction": "fake_follower",
+      "confidence": 0.5975,
+      "risk_level": "Needs Analyst Review",
+      "success": true
+    },
+    {
+      "account": "@nasa",
+      "investigation_id": "6dc81e18-db7f-48b1-8432-e2e234788905",
+      "prediction": "fake_follower",
+      "confidence": 0.531,
+      "risk_level": "Needs Analyst Review",
+      "success": true
+    },
+    {
+      "account": "cristiano",
+      "investigation_id": "3dd733ea-9147-4742-a6c9-96e3c0d3d741",
+      "prediction": "fake_follower",
+      "confidence": 0.3525,
+      "risk_level": "Needs Analyst Review",
+      "success": true
+    },
+    {
+      "account": "humansofny",
+      "investigation_id": "33782a71-ec4c-41af-8f11-3ca110b88e0a",
+      "prediction": "fake_follower",
+      "confidence": 0.3565,
+      "risk_level": "Needs Analyst Review",
+      "success": true
+    }
+  ],
+  "exported_records": [
+    {
+      "id": "c119ba13-e8d7-44fb-9983-ce8003351801",
+      "investigation_id": "4f3a2753-12e6-47ce-bf77-9448a007db5e",
+      "username": "elonmusk",
+      "format": "pdf",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\pdf\\spambot_report_elonmusk_20260602_044409.pdf",
+      "created_at": "2026-06-02 04:44:09.765821",
+      "report_type": "pdf"
+    },
+    {
+      "id": "a2d86564-9f53-45b6-9543-485e56dce36c",
+      "investigation_id": "4f3a2753-12e6-47ce-bf77-9448a007db5e",
+      "username": "elonmusk",
+      "format": "csv",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\csv\\spambot_report_elonmusk_20260602_044409.csv",
+      "created_at": "2026-06-02 04:44:09.799651",
+      "report_type": "csv"
+    },
+    {
+      "id": "eecb7b7f-4710-425d-b876-f241786eeab7",
+      "investigation_id": "909df116-2b0c-4712-b431-3ff618d00fcf",
+      "username": "OpenAI",
+      "format": "pdf",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\pdf\\spambot_report_OpenAI_20260602_044424.pdf",
+      "created_at": "2026-06-02 04:44:24.839832",
+      "report_type": "pdf"
+    },
+    {
+      "id": "9db64947-1a2a-4bd5-83b1-4379ca8efde6",
+      "investigation_id": "909df116-2b0c-4712-b431-3ff618d00fcf",
+      "username": "OpenAI",
+      "format": "csv",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\csv\\spambot_report_OpenAI_20260602_044424.csv",
+      "created_at": "2026-06-02 04:44:24.878261",
+      "report_type": "csv"
+    },
+    {
+      "id": "98229919-1afe-4254-a88c-ab5636114196",
+      "investigation_id": "6dc81e18-db7f-48b1-8432-e2e234788905",
+      "username": "nasa",
+      "format": "pdf",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\pdf\\spambot_report_nasa_20260602_044439.pdf",
+      "created_at": "2026-06-02 04:44:39.565638",
+      "report_type": "pdf"
+    },
+    {
+      "id": "93092934-8fc8-4ffc-a371-61117950737f",
+      "investigation_id": "6dc81e18-db7f-48b1-8432-e2e234788905",
+      "username": "nasa",
+      "format": "csv",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\csv\\spambot_report_nasa_20260602_044439.csv",
+      "created_at": "2026-06-02 04:44:39.601518",
+      "report_type": "csv"
+    },
+    {
+      "id": "0c9070ea-9a49-4b7c-b783-2ee33d8cd289",
+      "investigation_id": "3dd733ea-9147-4742-a6c9-96e3c0d3d741",
+      "username": "cristiano",
+      "format": "pdf",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\pdf\\spambot_report_cristiano_20260602_044451.pdf",
+      "created_at": "2026-06-02 04:44:51.952299",
+      "report_type": "pdf"
+    },
+    {
+      "id": "e0a5fd9c-7446-4d84-ac34-85cb5b6a622a",
+      "investigation_id": "3dd733ea-9147-4742-a6c9-96e3c0d3d741",
+      "username": "cristiano",
+      "format": "csv",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\csv\\spambot_report_cristiano_20260602_044451.csv",
+      "created_at": "2026-06-02 04:44:51.987927",
+      "report_type": "csv"
+    },
+    {
+      "id": "c6aa5ff4-9614-4002-a914-df413c833d01",
+      "investigation_id": "33782a71-ec4c-41af-8f11-3ca110b88e0a",
+      "username": "humansofny",
+      "format": "pdf",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\pdf\\spambot_report_humansofny_20260602_044505.pdf",
+      "created_at": "2026-06-02 04:45:05.927330",
+      "report_type": "pdf"
+    },
+    {
+      "id": "e3321098-1a6b-45b3-8431-af3f3f870bc1",
+      "investigation_id": "33782a71-ec4c-41af-8f11-3ca110b88e0a",
+      "username": "humansofny",
+      "format": "csv",
+      "file_path": "C:\\Users\\mohan\\OneDrive\\Desktop\\Projects\\SpamBot\\storage\\reports\\csv\\spambot_report_humansofny_20260602_044505.csv",
+      "created_at": "2026-06-02 04:45:05.961954",
+      "report_type": "csv"
+    }
+  ]
+}

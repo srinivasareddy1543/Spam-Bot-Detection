@@ -1,0 +1,8 @@
+{
+    "scaled_columns": [
+        "followers_count_log",
+        "friends_count_log",
+        "statuses_count_log",
+        "favourites_count_log"
+    ]
+}

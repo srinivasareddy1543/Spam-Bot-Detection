@@ -1,0 +1,6 @@
+{
+    "parquet_exists": true,
+    "target_exists": true,
+    "samples_count": 16418,
+    "status": "PASS"
+}

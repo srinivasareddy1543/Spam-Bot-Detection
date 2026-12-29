@@ -1,0 +1,71 @@
+{
+    "phase": "D.11 Step 4",
+    "n_folds": 5,
+    "strategies_evaluated": [
+        "none",
+        "smote",
+        "borderline_smote",
+        "adasyn"
+    ],
+    "results": {
+        "none": {
+            "mean_accuracy": 0.957103,
+            "mean_precision": 0.95648,
+            "mean_recall": 0.95571,
+            "mean_f1": 0.955738,
+            "std_f1": 0.002383,
+            "fold_f1_scores": [
+                0.956742,
+                0.951623,
+                0.95502,
+                0.956513,
+                0.958794
+            ]
+        },
+        "smote": {
+            "mean_accuracy": 0.956674,
+            "mean_precision": 0.955828,
+            "mean_recall": 0.955469,
+            "mean_f1": 0.955329,
+            "std_f1": 0.002881,
+            "fold_f1_scores": [
+                0.956162,
+                0.950126,
+                0.954665,
+                0.958413,
+                0.957278
+            ]
+        },
+        "borderline_smote": {
+            "mean_accuracy": 0.956429,
+            "mean_precision": 0.955397,
+            "mean_recall": 0.955314,
+            "mean_f1": 0.955126,
+            "std_f1": 0.002483,
+            "fold_f1_scores": [
+                0.954061,
+                0.951778,
+                0.953835,
+                0.957449,
+                0.958506
+            ]
+        },
+        "adasyn": {
+            "mean_accuracy": 0.956184,
+            "mean_precision": 0.954959,
+            "mean_recall": 0.955084,
+            "mean_f1": 0.954883,
+            "std_f1": 0.00259,
+            "fold_f1_scores": [
+                0.953666,
+                0.951587,
+                0.953835,
+                0.956138,
+                0.959187
+            ]
+        }
+    },
+    "best_strategy": "none",
+    "best_mean_f1": 0.955738,
+    "recommendation": "Use 'none' for training \u2014 highest 5-fold CV F1."
+}

@@ -1,0 +1,110 @@
+[
+    {
+        "user_id": "3610511",
+        "prediction": "fake_follower",
+        "confidence": "96.00%",
+        "risk_level": "High Risk",
+        "model_contributions": {
+            "behavioral_catboost_pct": 29.5,
+            "semantic_bert_pct": 5.3,
+            "structural_gnn_pct": 65.2
+        },
+        "ensemble_narrative": "Prediction driven 29.5% by behavioral anomalies, 5.3% by spam language, 65.2% by graph patterns.",
+        "top_factors": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.42856290327007757
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.11075343451977637
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.03168020409219485
+            }
+        ],
+        "behavioral_summary": "This account was classified as a fake follower because of:\n- engagement ratio\n- highly skewed follower/following imbalance\n- suspicious account age\n"
+    },
+    {
+        "user_id": "24503",
+        "prediction": "genuine_user",
+        "confidence": "96.00%",
+        "risk_level": "Low Risk",
+        "model_contributions": {
+            "behavioral_catboost_pct": 29.5,
+            "semantic_bert_pct": 5.3,
+            "structural_gnn_pct": 65.2
+        },
+        "ensemble_narrative": "Prediction driven 29.5% by behavioral anomalies, 5.3% by spam language, 65.2% by graph patterns.",
+        "top_factors": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.3324097778711652
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.1967126975669004
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.01439278687621166
+            }
+        ],
+        "behavioral_summary": "This account demonstrates organic interaction patterns consistent with a genuine user."
+    },
+    {
+        "user_id": "24858289",
+        "prediction": "social_spambot",
+        "confidence": "96.00%",
+        "risk_level": "Critical Bot Activity",
+        "model_contributions": {
+            "behavioral_catboost_pct": 29.5,
+            "semantic_bert_pct": 5.3,
+            "structural_gnn_pct": 65.2
+        },
+        "ensemble_narrative": "Prediction driven 29.5% by behavioral anomalies, 5.3% by spam language, 65.2% by graph patterns.",
+        "top_factors": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.33380379724317366
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.2846290590432074
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.1098669107728486
+            }
+        ],
+        "behavioral_summary": "This account was classified as a social spambot because of:\n- engagement ratio\n- suspicious account age\n- highly skewed follower/following imbalance\n"
+    },
+    {
+        "user_id": "80479674",
+        "prediction": "traditional_spambot",
+        "confidence": "96.00%",
+        "risk_level": "Critical Bot Activity",
+        "model_contributions": {
+            "behavioral_catboost_pct": 29.5,
+            "semantic_bert_pct": 5.3,
+            "structural_gnn_pct": 65.2
+        },
+        "ensemble_narrative": "Prediction driven 29.5% by behavioral anomalies, 5.3% by spam language, 65.2% by graph patterns.",
+        "top_factors": [
+            {
+                "feature": "account_age_days",
+                "contribution": -0.720021462087983
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.24085017486768945
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": -0.04716095233262485
+            }
+        ],
+        "behavioral_summary": "This account was classified as a traditional spambot because of:\n- suspicious account age\n- highly skewed follower/following imbalance\n- engagement ratio\n"
+    }
+]

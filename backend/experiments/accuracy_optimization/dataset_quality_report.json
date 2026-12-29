@@ -1,0 +1,39 @@
+{
+    "phase": "D.11 Step 1",
+    "status": "WARNING",
+    "total_samples": 16418,
+    "total_features": 30,
+    "class_distribution": {
+        "social_spambot": 4912,
+        "fake_follower": 3987,
+        "genuine_user": 3943,
+        "traditional_spambot": 3476,
+        "unknown": 100
+    },
+    "platform_distribution": {
+        "combined": 16418
+    },
+    "missing_values_total": 0,
+    "missing_by_column": {},
+    "duplicate_rows": 0,
+    "duplicate_usernames": 0,
+    "constant_features": [],
+    "near_constant_features": [
+        "extreme_activity_flag",
+        "degree_centrality",
+        "betweenness_centrality",
+        "clustering_coefficient"
+    ],
+    "unknown_labels": 100,
+    "class_imbalance_ratio": 1.413,
+    "split_validation": {
+        "total_usable": 16318,
+        "expected_train_70pct": 11422,
+        "expected_val_15pct": 2447,
+        "expected_test_15pct": 2447,
+        "split_ratio_validated": true
+    },
+    "flagged_issues": [
+        "Unknown labels: 100"
+    ]
+}

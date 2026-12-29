@@ -1,0 +1,116 @@
+{
+    "global_importance": [
+        {
+            "feature": "account_age_days",
+            "importance": 19.244209420233002
+        },
+        {
+            "feature": "favorites_per_day",
+            "importance": 11.494016807543536
+        },
+        {
+            "feature": "engagement_ratio",
+            "importance": 10.063554734276336
+        },
+        {
+            "feature": "tweets_per_day",
+            "importance": 8.70949031923949
+        },
+        {
+            "feature": "posting_interval_mean",
+            "importance": 7.1371739550254
+        },
+        {
+            "feature": "follower_following_ratio",
+            "importance": 5.182546130591005
+        },
+        {
+            "feature": "social_reputation_score",
+            "importance": 5.10575418650498
+        },
+        {
+            "feature": "avg_tweet_length",
+            "importance": 4.952036487162865
+        },
+        {
+            "feature": "uppercase_ratio",
+            "importance": 3.7510141572052165
+        },
+        {
+            "feature": "hashtag_density",
+            "importance": 2.9605376595302255
+        },
+        {
+            "feature": "emoji_density",
+            "importance": 2.577528560619379
+        },
+        {
+            "feature": "activity_regularization_score",
+            "importance": 2.174373111916431
+        },
+        {
+            "feature": "posting_consistency_score",
+            "importance": 2.0813084588298096
+        },
+        {
+            "feature": "punctuation_density",
+            "importance": 1.9087105034091787
+        },
+        {
+            "feature": "nighttime_activity_ratio",
+            "importance": 1.8851412550400546
+        },
+        {
+            "feature": "posting_interval_std",
+            "importance": 1.685298114460175
+        },
+        {
+            "feature": "username_numeric_ratio",
+            "importance": 1.5924818483158913
+        },
+        {
+            "feature": "url_density",
+            "importance": 1.374347386288578
+        },
+        {
+            "feature": "spam_keyword_score",
+            "importance": 1.2498669364128328
+        },
+        {
+            "feature": "mention_density",
+            "importance": 1.2474132543638816
+        },
+        {
+            "feature": "profile_entropy_score",
+            "importance": 1.1797797407872328
+        },
+        {
+            "feature": "suspicious_follow_ratio",
+            "importance": 1.0966155938737763
+        },
+        {
+            "feature": "low_engagement_flag",
+            "importance": 0.7271232697644548
+        },
+        {
+            "feature": "burst_posting_score",
+            "importance": 0.6196781086062786
+        },
+        {
+            "feature": "extreme_activity_flag",
+            "importance": 0.0
+        },
+        {
+            "feature": "degree_centrality",
+            "importance": 0.0
+        },
+        {
+            "feature": "betweenness_centrality",
+            "importance": 0.0
+        },
+        {
+            "feature": "clustering_coefficient",
+            "importance": 0.0
+        }
+    ]
+}

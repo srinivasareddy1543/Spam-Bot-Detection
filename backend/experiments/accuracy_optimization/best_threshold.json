@@ -1,0 +1,96 @@
+{
+    "phase": "D.11 Step 7",
+    "thresholds_evaluated": [
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8
+    ],
+    "results_by_threshold": {
+        "0.5": {
+            "threshold": 0.5,
+            "accuracy": 0.974673,
+            "precision": 0.99067,
+            "recall": 0.975676,
+            "f1": 0.983115,
+            "fpr": 0.028428,
+            "fnr": 0.024324,
+            "roc_auc": 0.996646
+        },
+        "0.55": {
+            "threshold": 0.55,
+            "accuracy": 0.975082,
+            "precision": 0.993381,
+            "recall": 0.973514,
+            "f1": 0.983347,
+            "fpr": 0.020067,
+            "fnr": 0.026486,
+            "roc_auc": 0.996646
+        },
+        "0.6": {
+            "threshold": 0.6,
+            "accuracy": 0.974673,
+            "precision": 0.993377,
+            "recall": 0.972973,
+            "f1": 0.983069,
+            "fpr": 0.020067,
+            "fnr": 0.027027,
+            "roc_auc": 0.996646
+        },
+        "0.65": {
+            "threshold": 0.65,
+            "accuracy": 0.974265,
+            "precision": 0.994466,
+            "recall": 0.971351,
+            "f1": 0.982773,
+            "fpr": 0.016722,
+            "fnr": 0.028649,
+            "roc_auc": 0.996646
+        },
+        "0.7": {
+            "threshold": 0.7,
+            "accuracy": 0.973448,
+            "precision": 0.995008,
+            "recall": 0.96973,
+            "f1": 0.982206,
+            "fpr": 0.01505,
+            "fnr": 0.03027,
+            "roc_auc": 0.996646
+        },
+        "0.75": {
+            "threshold": 0.75,
+            "accuracy": 0.972631,
+            "precision": 0.996657,
+            "recall": 0.967027,
+            "f1": 0.981619,
+            "fpr": 0.010033,
+            "fnr": 0.032973,
+            "roc_auc": 0.996646
+        },
+        "0.8": {
+            "threshold": 0.8,
+            "accuracy": 0.972222,
+            "precision": 0.997765,
+            "recall": 0.965405,
+            "f1": 0.981319,
+            "fpr": 0.006689,
+            "fnr": 0.034595,
+            "roc_auc": 0.996646
+        }
+    },
+    "best_threshold": 0.8,
+    "best_metrics": {
+        "threshold": 0.8,
+        "accuracy": 0.972222,
+        "precision": 0.997765,
+        "recall": 0.965405,
+        "f1": 0.981319,
+        "fpr": 0.006689,
+        "fnr": 0.034595,
+        "roc_auc": 0.996646
+    },
+    "selection_criterion": "maximize(F1 - FPR)"
+}

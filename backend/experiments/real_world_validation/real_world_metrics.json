@@ -1,0 +1,36 @@
+{
+    "phase": "D.11 Step 8",
+    "combined": {
+        "accuracy": 0.962827,
+        "precision": 0.962126,
+        "recall": 0.96203,
+        "f1": 0.961755,
+        "roc_auc": 0.996646,
+        "fpr": 0.025084,
+        "fnr": 0.024865
+    },
+    "twitter": {
+        "platform": "Twitter",
+        "samples": 2448,
+        "accuracy": 0.962827,
+        "precision": 0.962126,
+        "recall": 0.96203,
+        "f1": 0.961755,
+        "roc_auc": 0.996646,
+        "fpr": 0.025084,
+        "fnr": 0.024865
+    },
+    "instagram": {
+        "platform": "Instagram",
+        "samples": 0,
+        "note": "no samples"
+    },
+    "success_criteria": {
+        "accuracy_target_met": true,
+        "f1_target_met": true,
+        "fpr_target_met": true,
+        "accuracy_stretch_met": false,
+        "f1_stretch_met": true,
+        "fpr_stretch_met": false
+    }
+}

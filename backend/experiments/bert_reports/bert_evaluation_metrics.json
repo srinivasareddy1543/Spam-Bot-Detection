@@ -1,0 +1,49 @@
+{
+    "accuracy": 0.8324607329842932,
+    "macro_precision": 0.519128307150534,
+    "macro_recall": 0.5322931491316371,
+    "macro_f1": 0.5235849056603773,
+    "per_class": {
+        "fake_follower": {
+            "precision": 0.8480825958702065,
+            "recall": 0.968013468013468,
+            "f1": 0.9040880503144654,
+            "support": 594
+        },
+        "genuine_user": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 73
+        },
+        "traditional_spambot": {
+            "precision": 0.7093023255813954,
+            "recall": 0.6288659793814433,
+            "f1": 0.6666666666666666,
+            "support": 97
+        }
+    },
+    "confusion_matrix": [
+        [
+            575,
+            0,
+            19
+        ],
+        [
+            67,
+            0,
+            6
+        ],
+        [
+            36,
+            0,
+            61
+        ]
+    ],
+    "roc_auc": {
+        "fake_follower": 0.834947514359279,
+        "genuine_user": 0.8215014967388935,
+        "traditional_spambot": 0.908051129074638
+    },
+    "macro_roc_auc": 0.8548333800576035
+}

@@ -1,0 +1,20 @@
+{
+    "success": false,
+    "total_records": 300,
+    "category_counts": {
+        "Genuine Users": 50,
+        "Influencers": 50,
+        "Organizations": 50,
+        "Government": 50,
+        "Known Bots": 50,
+        "Small Personal Accounts": 50
+    },
+    "duplicate_accounts": 5,
+    "invalid_labels": [],
+    "unrealistic_followers_count": 0,
+    "unrealistic_engagement_count": 0,
+    "flagged_issues": [
+        "Found 5 duplicate accounts in benchmark set"
+    ],
+    "status": "FAIL"
+}

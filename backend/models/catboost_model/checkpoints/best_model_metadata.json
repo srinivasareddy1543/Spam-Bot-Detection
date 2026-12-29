@@ -1,0 +1,109 @@
+{
+    "features": [
+        "follower_following_ratio",
+        "engagement_ratio",
+        "account_age_days",
+        "tweets_per_day",
+        "favorites_per_day",
+        "social_reputation_score",
+        "posting_consistency_score",
+        "suspicious_follow_ratio",
+        "extreme_activity_flag",
+        "low_engagement_flag",
+        "username_numeric_ratio",
+        "profile_entropy_score",
+        "avg_tweet_length",
+        "uppercase_ratio",
+        "punctuation_density",
+        "spam_keyword_score",
+        "emoji_density",
+        "url_density",
+        "hashtag_density",
+        "mention_density",
+        "posting_interval_mean",
+        "posting_interval_std",
+        "nighttime_activity_ratio",
+        "burst_posting_score",
+        "activity_regularization_score",
+        "degree_centrality",
+        "betweenness_centrality",
+        "clustering_coefficient"
+    ],
+    "params": {
+        "iterations": 398,
+        "depth": 6,
+        "learning_rate": 0.1842208948135869,
+        "l2_leaf_reg": 0.6152666052483976,
+        "border_count": 166,
+        "bagging_temperature": 0.36516435909871525,
+        "random_seed": 42,
+        "eval_metric": "MultiClass",
+        "task_type": "CPU"
+    },
+    "metrics": {
+        "accuracy": 0.9575163398692811,
+        "macro_precision": 0.957281702383606,
+        "macro_recall": 0.9565406221506445,
+        "macro_f1": 0.9563146345764145,
+        "per_class": {
+            "fake_follower": {
+                "precision": 0.9181102362204724,
+                "recall": 0.9749163879598662,
+                "f1": 0.9456609894566099,
+                "support": 598
+            },
+            "genuine_user": {
+                "precision": 0.9578754578754579,
+                "recall": 0.8834459459459459,
+                "f1": 0.9191564147627417,
+                "support": 592
+            },
+            "social_spambot": {
+                "precision": 0.979757085020243,
+                "recall": 0.9850746268656716,
+                "f1": 0.9824086603518268,
+                "support": 737
+            },
+            "traditional_spambot": {
+                "precision": 0.973384030418251,
+                "recall": 0.982725527831094,
+                "f1": 0.9780324737344794,
+                "support": 521
+            }
+        },
+        "confusion_matrix": [
+            [
+                583,
+                10,
+                2,
+                3
+            ],
+            [
+                48,
+                523,
+                10,
+                11
+            ],
+            [
+                0,
+                11,
+                726,
+                0
+            ],
+            [
+                4,
+                2,
+                3,
+                512
+            ]
+        ],
+        "roc_auc": {
+            "fake_follower": 0.9957552201030462,
+            "genuine_user": 0.9903563315470645,
+            "social_spambot": 0.9977081808427709,
+            "traditional_spambot": 0.9988844254841046
+        },
+        "macro_roc_auc": 0.9956760394942465,
+        "hardest_class_to_predict": "genuine_user"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "nulls_before": {
+        "followers_count": 0,
+        "friends_count": 0,
+        "statuses_count": 0,
+        "favourites_count": 0
+    },
+    "outlier_thresholds": {
+        "followers_count": {
+            "p99": 10241.0,
+            "clipped_count": 164
+        },
+        "friends_count": {
+            "p99": 5528.469999999999,
+            "clipped_count": 165
+        },
+        "statuses_count": {
+            "p99": 75051.11999999995,
+            "clipped_count": 165
+        },
+        "favourites_count": {
+            "p99": 21261.689999999995,
+            "clipped_count": 165
+        }
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "best_threshold": 0.7,
+    "minimizing_fpr": 0.044,
+    "matching_f1": 0.6292134831460674,
+    "before_calibration_metrics": {
+        "accuracy": 0.26,
+        "precision": 0.12608695652173912,
+        "recall": 0.58,
+        "f1": 0.2071428571428571,
+        "false_positive_rate": 0.804,
+        "false_negative_rate": 0.42,
+        "tp": 29,
+        "tn": 49,
+        "fp": 201,
+        "fn": 21
+    },
+    "after_calibration_metrics": {
+        "accuracy": 0.89,
+        "precision": 0.717948717948718,
+        "recall": 0.56,
+        "f1": 0.6292134831460674,
+        "false_positive_rate": 0.044,
+        "false_negative_rate": 0.44,
+        "tp": 28,
+        "tn": 239,
+        "fp": 11,
+        "fn": 22
+    },
+    "candidate_threshold_metrics": {
+        "0.5": {
+            "accuracy": 0.78,
+            "precision": 0.3918918918918919,
+            "recall": 0.58,
+            "f1": 0.46774193548387094,
+            "false_positive_rate": 0.18,
+            "false_negative_rate": 0.42,
+            "tp": 29,
+            "tn": 205,
+            "fp": 45,
+            "fn": 21
+        },
+        "0.55": {
+            "accuracy": 0.8,
+            "precision": 0.4264705882352941,
+            "recall": 0.58,
+            "f1": 0.4915254237288135,
+            "false_positive_rate": 0.156,
+            "false_negative_rate": 0.42,
+            "tp": 29,
+            "tn": 211,
+            "fp": 39,
+            "fn": 21
+        },
+        "0.6": {
+            "accuracy": 0.8366666666666667,
+            "precision": 0.509090909090909,
+            "recall": 0.56,
+            "f1": 0.5333333333333333,
+            "false_positive_rate": 0.108,
+            "false_negative_rate": 0.44,
+            "tp": 28,
+            "tn": 223,
+            "fp": 27,
+            "fn": 22
+        },
+        "0.65": {
+            "accuracy": 0.8666666666666667,
+            "precision": 0.6086956521739131,
+            "recall": 0.56,
+            "f1": 0.5833333333333334,
+            "false_positive_rate": 0.072,
+            "false_negative_rate": 0.44,
+            "tp": 28,
+            "tn": 232,
+            "fp": 18,
+            "fn": 22
+        },
+        "0.7": {
+            "accuracy": 0.89,
+            "precision": 0.717948717948718,
+            "recall": 0.56,
+            "f1": 0.6292134831460674,
+            "false_positive_rate": 0.044,
+            "false_negative_rate": 0.44,
+            "tp": 28,
+            "tn": 239,
+            "fp": 11,
+            "fn": 22
+        }
+    }
+}

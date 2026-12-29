@@ -1,0 +1,28 @@
+datasets:
+  base_path: "../datasets"
+  cresci_2015:
+    name: "cresci-2015"
+    subfolders:
+      genuine_user: ["TFP.csv"]
+      traditional_spambot: ["TWT.csv"]
+      fake_follower: ["E13.csv", "FSF.csv", "INT.csv"]
+  cresci_2017:
+    name: "cresci-2017"
+    subfolders:
+      genuine_user: ["genuine_accounts.csv"]
+      traditional_spambot: ["traditional_spambots_1.csv", "traditional_spambots_2.csv", "traditional_spambots_3.csv", "traditional_spambots_4.csv"]
+      social_spambot: ["social_spambots_1.csv", "social_spambots_2.csv", "social_spambots_3.csv"]
+      fake_follower: ["fake_followers.csv"]
+  twibot20:
+    name: "twibot20"
+    file: "twibot20.json"
+
+processed:
+  output_dir: "datasets/processed"
+  users_file: "master_users.parquet"
+  tweets_file: "master_tweets.parquet"
+  graph_file: "master_graph.parquet"
+
+reports:
+  dataset_reports_dir: "experiments/dataset_reports"
+  eda_dir: "experiments/eda"

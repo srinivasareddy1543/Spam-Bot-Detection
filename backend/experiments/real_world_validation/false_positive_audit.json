@@ -1,0 +1,451 @@
+[
+    {
+        "username": "Unicef",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.7037,
+        "top_5_features": [
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.10823595844828296,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.09402147035942385,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.026749071759235046,
+                "direction": "towards Bot"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 7546596,
+            "following_count": 260,
+            "verified": true,
+            "engagement_ratio": 0.003341548823992823
+        },
+        "provider_payload": {
+            "username": "Unicef",
+            "platform": "twitter",
+            "verified": true,
+            "bio": "Bio of Unicef in Organizations category.",
+            "category": "organization",
+            "followers_count": 7546596,
+            "following_count": 260
+        }
+    },
+    {
+        "username": "cabinetofficeuk",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.7073,
+        "top_5_features": [
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.18087352253487338,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.06288426881333888,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.023684097710024755,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 12596187,
+            "following_count": 129,
+            "verified": true,
+            "engagement_ratio": 0.0018133603759342906
+        },
+        "provider_payload": {
+            "username": "cabinetofficeuk",
+            "platform": "twitter",
+            "verified": true,
+            "bio": "Bio of cabinetofficeuk in Government category.",
+            "category": "government",
+            "followers_count": 12596187,
+            "following_count": 129
+        }
+    },
+    {
+        "username": "personal_user_0",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.7528,
+        "top_5_features": [
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.25727971498748675,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.1976234549692517,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.03310773434751757,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 2220,
+            "following_count": 801,
+            "verified": false,
+            "engagement_ratio": 0.008995993364779919
+        },
+        "provider_payload": {
+            "username": "personal_user_0",
+            "platform": "twitter",
+            "verified": false,
+            "bio": "Bio of personal_user_0 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 2220,
+            "following_count": 801,
+            "posts_count": 159
+        }
+    },
+    {
+        "username": "personal_user_6",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.7424,
+        "top_5_features": [
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.19059786731059317,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.156441269040304,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.004062055317081986,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 2309,
+            "following_count": 176,
+            "verified": false,
+            "engagement_ratio": 0.009215022210798885
+        },
+        "provider_payload": {
+            "username": "personal_user_6",
+            "platform": "twitter",
+            "verified": false,
+            "bio": "Bio of personal_user_6 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 2309,
+            "following_count": 176,
+            "posts_count": 170
+        }
+    },
+    {
+        "username": "personal_user_12",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "traditional_spambot",
+        "prediction": "traditional_spambot",
+        "confidence": 0.8041,
+        "top_5_features": [
+            {
+                "feature": "account_age_days",
+                "contribution_value": 0.148492360559973,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": 0.07146298800907372,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": -0.0695427387805529,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 1359,
+            "following_count": 825,
+            "verified": false,
+            "engagement_ratio": 0.012656996259312108
+        },
+        "provider_payload": {
+            "username": "personal_user_12",
+            "platform": "twitter",
+            "verified": false,
+            "bio": "Bio of personal_user_12 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 1359,
+            "following_count": 825,
+            "posts_count": 150
+        }
+    },
+    {
+        "username": "personal_user_20",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "traditional_spambot",
+        "prediction": "traditional_spambot",
+        "confidence": 0.7809,
+        "top_5_features": [
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.060155117128207626,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.02916911872921534,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": 0.02494610337186589,
+                "direction": "towards Bot"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 234,
+            "following_count": 1232,
+            "verified": false,
+            "engagement_ratio": 0.019887823857216505
+        },
+        "provider_payload": {
+            "username": "personal_user_20",
+            "platform": "twitter",
+            "verified": false,
+            "bio": "Bio of personal_user_20 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 234,
+            "following_count": 1232,
+            "posts_count": 89
+        }
+    },
+    {
+        "username": "personal_user_23",
+        "platform": "instagram",
+        "expected_label": "genuine_user",
+        "predicted_label": "traditional_spambot",
+        "prediction": "traditional_spambot",
+        "confidence": 0.7014,
+        "top_5_features": [
+            {
+                "feature": "account_age_days",
+                "contribution_value": 0.08770636794398214,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.02790138296039815,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.004695957306652985,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 926,
+            "following_count": 717,
+            "verified": false,
+            "engagement_ratio": 0.0201846395580908
+        },
+        "provider_payload": {
+            "username": "personal_user_23",
+            "platform": "instagram",
+            "verified": false,
+            "bio": "Bio of personal_user_23 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 926,
+            "following_count": 717,
+            "posts_count": 152
+        }
+    },
+    {
+        "username": "personal_user_37",
+        "platform": "instagram",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.7342,
+        "top_5_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.29363685218336744,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.1443587613003906,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.03572093016665916,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 4478,
+            "following_count": 1367,
+            "verified": false,
+            "engagement_ratio": 0.015991156242417696
+        },
+        "provider_payload": {
+            "username": "personal_user_37",
+            "platform": "instagram",
+            "verified": false,
+            "bio": "Bio of personal_user_37 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 4478,
+            "following_count": 1367,
+            "posts_count": 88
+        }
+    },
+    {
+        "username": "personal_user_38",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.8444,
+        "top_5_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.38089538486913027,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.18672898483466888,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.01281004254289632,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 1119,
+            "following_count": 79,
+            "verified": false,
+            "engagement_ratio": 0.01971452073304969
+        },
+        "provider_payload": {
+            "username": "personal_user_38",
+            "platform": "twitter",
+            "verified": false,
+            "bio": "Bio of personal_user_38 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 1119,
+            "following_count": 79,
+            "posts_count": 54
+        }
+    },
+    {
+        "username": "personal_user_39",
+        "platform": "instagram",
+        "expected_label": "genuine_user",
+        "predicted_label": "traditional_spambot",
+        "prediction": "traditional_spambot",
+        "confidence": 0.8405,
+        "top_5_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": -0.11984337346590608,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": 0.0937667925651836,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.06981366562195368,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 423,
+            "following_count": 1264,
+            "verified": false,
+            "engagement_ratio": 0.01139410437472323
+        },
+        "provider_payload": {
+            "username": "personal_user_39",
+            "platform": "instagram",
+            "verified": false,
+            "bio": "Bio of personal_user_39 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 423,
+            "following_count": 1264,
+            "posts_count": 54
+        }
+    },
+    {
+        "username": "personal_user_44",
+        "platform": "twitter",
+        "expected_label": "genuine_user",
+        "predicted_label": "fake_follower",
+        "prediction": "fake_follower",
+        "confidence": 0.7448,
+        "top_5_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution_value": 0.42621540005531605,
+                "direction": "towards Bot"
+            },
+            {
+                "feature": "account_age_days",
+                "contribution_value": -0.2558121211376191,
+                "direction": "towards Genuine"
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution_value": -0.01012049129039552,
+                "direction": "towards Genuine"
+            }
+        ],
+        "profile_metrics": {
+            "followers_count": 2070,
+            "following_count": 557,
+            "verified": false,
+            "engagement_ratio": 0.014158964158781444
+        },
+        "provider_payload": {
+            "username": "personal_user_44",
+            "platform": "twitter",
+            "verified": false,
+            "bio": "Bio of personal_user_44 in Small Personal Accounts category.",
+            "category": "personal",
+            "followers_count": 2070,
+            "following_count": 557,
+            "posts_count": 93
+        }
+    }
+]

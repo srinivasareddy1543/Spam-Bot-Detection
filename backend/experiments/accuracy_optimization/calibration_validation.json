@@ -1,0 +1,82 @@
+{
+    "validation_passed": true,
+    "errors": [],
+    "test_cases_run": 3,
+    "results": [
+        {
+            "test_case": {
+                "prediction": "fake_follower",
+                "confidence": 0.75,
+                "profile": {
+                    "username": "elonmusk",
+                    "verified": true,
+                    "followers_count": 180000000
+                },
+                "feature_row": {
+                    "engagement_ratio": 0.02
+                }
+            },
+            "calibration_output": {
+                "raw_prediction": "fake_follower",
+                "raw_confidence": 0.75,
+                "calibrated_display_label": "LOW CONFIDENCE / NEEDS REVIEW",
+                "display_confidence": 0.3937,
+                "analyst_review_status": true,
+                "risk_level": "Low Risk \u2014 Genuine Account"
+            },
+            "raw_prediction_untouched": true,
+            "raw_confidence_untouched": true,
+            "passed": true
+        },
+        {
+            "test_case": {
+                "prediction": "social_spambot",
+                "confidence": 0.9,
+                "profile": {
+                    "username": "normal_user",
+                    "verified": false,
+                    "followers_count": 500
+                },
+                "feature_row": {
+                    "engagement_ratio": 0.01
+                }
+            },
+            "calibration_output": {
+                "raw_prediction": "social_spambot",
+                "raw_confidence": 0.9,
+                "calibrated_display_label": "social_spambot",
+                "display_confidence": 0.9,
+                "analyst_review_status": false,
+                "risk_level": "Critical Bot Activity \u2014 Social Spambot"
+            },
+            "raw_prediction_untouched": true,
+            "raw_confidence_untouched": true,
+            "passed": true
+        },
+        {
+            "test_case": {
+                "prediction": "genuine_user",
+                "confidence": 0.95,
+                "profile": {
+                    "username": "nasa",
+                    "verified": true,
+                    "followers_count": 70000000
+                },
+                "feature_row": {
+                    "engagement_ratio": 0.015
+                }
+            },
+            "calibration_output": {
+                "raw_prediction": "genuine_user",
+                "raw_confidence": 0.95,
+                "calibrated_display_label": "Genuine (Whitelisted)",
+                "display_confidence": 0.95,
+                "analyst_review_status": true,
+                "risk_level": "Low Risk \u2014 Genuine Account"
+            },
+            "raw_prediction_untouched": true,
+            "raw_confidence_untouched": true,
+            "passed": true
+        }
+    ]
+}

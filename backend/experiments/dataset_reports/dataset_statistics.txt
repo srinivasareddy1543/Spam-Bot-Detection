@@ -1,0 +1,16 @@
+=== DATASET STATISTICS REPORT ===
+
+Total Users: 16418
+Total Tweets: 9269345
+
+--- Class Distribution ---
+social_spambot: 4912
+fake_follower: 3987
+genuine_user: 3943
+traditional_spambot: 3476
+unknown: 100
+
+--- Missing Values (Users) ---
+verified: 16307 missing
+description: 5887 missing
+name: 1 missing

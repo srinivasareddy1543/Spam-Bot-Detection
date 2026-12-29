@@ -1,0 +1,186 @@
+{
+    "baseline": {
+        "accuracy": 0.956291,
+        "precision": 0.956184,
+        "recall": 0.955105,
+        "f1": 0.955049
+    },
+    "features": {
+        "avg_retweets_ratio": {
+            "accuracy_delta": 0.001634,
+            "precision_delta": 0.002079,
+            "recall_delta": 0.001512,
+            "f1_delta": 0.001853,
+            "max_correlation": 1.0,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 1.000 > 0.90"
+            ]
+        },
+        "avg_replies_ratio": {
+            "accuracy_delta": 0.001634,
+            "precision_delta": 0.002079,
+            "recall_delta": 0.001512,
+            "f1_delta": 0.001853,
+            "max_correlation": 1.0,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 1.000 > 0.90"
+            ]
+        },
+        "engagement_velocity": {
+            "accuracy_delta": 0.001225,
+            "precision_delta": 0.001488,
+            "recall_delta": 0.001148,
+            "f1_delta": 0.001375,
+            "max_correlation": 0.9874,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 0.987 > 0.90"
+            ]
+        },
+        "verified_score": {
+            "accuracy_delta": -0.003268,
+            "precision_delta": -0.003465,
+            "recall_delta": -0.003477,
+            "f1_delta": -0.003405,
+            "max_correlation": 1.0,
+            "keep": false,
+            "rejection_reason": [
+                "F1 delta non-positive",
+                "Max correlation 1.000 > 0.90"
+            ]
+        },
+        "account_reputation_score": {
+            "accuracy_delta": -0.002042,
+            "precision_delta": -0.001773,
+            "recall_delta": -0.002395,
+            "f1_delta": -0.002068,
+            "max_correlation": 0.9453,
+            "keep": false,
+            "rejection_reason": [
+                "F1 delta non-positive",
+                "Max correlation 0.945 > 0.90"
+            ]
+        },
+        "avg_comments_ratio": {
+            "accuracy_delta": 0.001634,
+            "precision_delta": 0.002079,
+            "recall_delta": 0.001512,
+            "f1_delta": 0.001853,
+            "max_correlation": 1.0,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 1.000 > 0.90"
+            ]
+        },
+        "avg_likes_ratio": {
+            "accuracy_delta": 0.001634,
+            "precision_delta": 0.002079,
+            "recall_delta": 0.001512,
+            "f1_delta": 0.001853,
+            "max_correlation": 1.0,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 1.000 > 0.90"
+            ]
+        },
+        "profile_completion_score": {
+            "accuracy_delta": 0.000408,
+            "precision_delta": 0.000388,
+            "recall_delta": 0.000418,
+            "f1_delta": 0.000411,
+            "max_correlation": 0.6957,
+            "keep": true,
+            "rejection_reason": []
+        },
+        "content_consistency_score": {
+            "accuracy_delta": 0.0,
+            "precision_delta": 7.1e-05,
+            "recall_delta": -0.000115,
+            "f1_delta": 4.4e-05,
+            "max_correlation": 0.9333,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 0.933 > 0.90"
+            ]
+        },
+        "follower_growth_proxy": {
+            "accuracy_delta": 0.0,
+            "precision_delta": 0.000146,
+            "recall_delta": -4e-06,
+            "f1_delta": 5e-05,
+            "max_correlation": 0.9954,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 0.995 > 0.90"
+            ]
+        },
+        "posting_entropy": {
+            "accuracy_delta": -0.000408,
+            "precision_delta": -0.000444,
+            "recall_delta": -0.000418,
+            "f1_delta": -0.000385,
+            "max_correlation": 1.0,
+            "keep": false,
+            "rejection_reason": [
+                "F1 delta non-positive",
+                "Max correlation 1.000 > 0.90"
+            ]
+        },
+        "engagement_stability": {
+            "accuracy_delta": -0.000817,
+            "precision_delta": -0.000681,
+            "recall_delta": -0.001017,
+            "f1_delta": -0.000821,
+            "max_correlation": 0.9326,
+            "keep": false,
+            "rejection_reason": [
+                "F1 delta non-positive",
+                "Max correlation 0.933 > 0.90"
+            ]
+        },
+        "audience_quality_proxy": {
+            "accuracy_delta": 0.0,
+            "precision_delta": 0.000292,
+            "recall_delta": -0.000115,
+            "f1_delta": 0.000131,
+            "max_correlation": 0.9449,
+            "keep": false,
+            "rejection_reason": [
+                "Max correlation 0.945 > 0.90"
+            ]
+        },
+        "activity_variance": {
+            "accuracy_delta": 0.0,
+            "precision_delta": 0.00016,
+            "recall_delta": -0.000119,
+            "f1_delta": 3.3e-05,
+            "max_correlation": 0.8437,
+            "keep": true,
+            "rejection_reason": []
+        }
+    },
+    "summary": {
+        "features_kept": [
+            "profile_completion_score",
+            "activity_variance"
+        ],
+        "features_rejected": [
+            "avg_retweets_ratio",
+            "avg_replies_ratio",
+            "engagement_velocity",
+            "verified_score",
+            "account_reputation_score",
+            "avg_comments_ratio",
+            "avg_likes_ratio",
+            "content_consistency_score",
+            "follower_growth_proxy",
+            "posting_entropy",
+            "engagement_stability",
+            "audience_quality_proxy"
+        ],
+        "kept_count": 2,
+        "rejected_count": 12
+    }
+}

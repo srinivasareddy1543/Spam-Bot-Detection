@@ -1,0 +1,28 @@
+{
+    "duplicate_rows": 0,
+    "duplicate_usernames": 0,
+    "duplicate_account_ids": 0,
+    "missing_labels": 0,
+    "label_inconsistencies": [],
+    "class_imbalance": {
+        "social_spambot": 4912,
+        "fake_follower": 3987,
+        "genuine_user": 3943,
+        "traditional_spambot": 3476,
+        "unknown": 100
+    },
+    "class_percentages": {
+        "social_spambot": 0.29918382263369475,
+        "fake_follower": 0.24284322085515897,
+        "genuine_user": 0.24016323547326104,
+        "traditional_spambot": 0.21171884516993544,
+        "unknown": 0.006090875867949811
+    },
+    "train_test_leakage_count": 0,
+    "validation_test_leakage_count": 0,
+    "train_validation_leakage_count": 0,
+    "train_test_leakage": [],
+    "validation_test_leakage": [],
+    "train_val_leakage": [],
+    "leakage_detected": false
+}

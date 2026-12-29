@@ -1,0 +1,37 @@
+# FastAPI & Web
+fastapi
+uvicorn
+pydantic
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# Machine Learning
+catboost
+torch
+torchvision
+torchaudio
+transformers
+torch-geometric
+# Using the stable matching PyTorch Geometric dependencies can sometimes be tricky.
+# We will use pre-built wheels if necessary, but starting with standard pip.
+
+# Explainable AI
+shap
+lime
+
+# Experiment Tracking
+mlflow
+
+# Configuration
+pyyaml
+
+# Visualization
+plotly
+matplotlib
+
+# Database
+psycopg2-binary
+SQLAlchemy

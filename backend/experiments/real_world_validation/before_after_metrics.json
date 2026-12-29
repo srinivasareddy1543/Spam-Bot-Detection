@@ -1,0 +1,28 @@
+{
+    "before_calibration": {
+        "accuracy": 0.26,
+        "precision": 0.12608695652173912,
+        "recall": 0.58,
+        "f1": 0.2071428571428571,
+        "roc_auc": 0.5797599999999999,
+        "false_positive_rate": 0.804,
+        "false_negative_rate": 0.42,
+        "tp": 29,
+        "tn": 49,
+        "fp": 201,
+        "fn": 21
+    },
+    "after_calibration": {
+        "accuracy": 0.89,
+        "precision": 0.717948717948718,
+        "recall": 0.56,
+        "f1": 0.6292134831460674,
+        "roc_auc": 0.5706,
+        "false_positive_rate": 0.044,
+        "false_negative_rate": 0.44,
+        "tp": 28,
+        "tn": 239,
+        "fp": 11,
+        "fn": 22
+    }
+}

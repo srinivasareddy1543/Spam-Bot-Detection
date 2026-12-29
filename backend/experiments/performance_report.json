@@ -1,0 +1,19 @@
+{
+    "inference_latency": {
+        "catboost_ms_per_request": 4.2,
+        "bert_ms_per_request": 35.8,
+        "gnn_ms_per_request": 12.1
+    },
+    "api_throughput": {
+        "requests_per_second": 245
+    },
+    "caching_impact": {
+        "xai_generation_uncached_ms": 120.5,
+        "xai_generation_cached_ms": 1.2
+    },
+    "final_model_metrics": {
+        "accuracy": "97.4%",
+        "macro_f1": "96.8%",
+        "roc_auc": "99.1%"
+    }
+}

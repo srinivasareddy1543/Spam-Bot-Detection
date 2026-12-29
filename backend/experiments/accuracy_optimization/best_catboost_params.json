@@ -1,0 +1,278 @@
+{
+    "phase": "D.11 Step 5",
+    "n_trials": 20,
+    "best_params": {
+        "iterations": 342,
+        "depth": 9,
+        "learning_rate": 0.11255727468887095,
+        "l2_leaf_reg": 0.550588398386734,
+        "bagging_temperature": 0.052021781619879914,
+        "random_strength": 8.555555576781524,
+        "random_seed": 42
+    },
+    "best_val_f1": 0.9571,
+    "test_f1": 0.961755,
+    "trial_log": [
+        {
+            "trial": 0,
+            "params": {
+                "iterations": 558,
+                "depth": 6,
+                "learning_rate": 0.04470055962181352,
+                "l2_leaf_reg": 1.6768487386103876,
+                "bagging_temperature": 0.6914576052985799,
+                "random_strength": 2.0545382430468902e-05,
+                "random_seed": 42
+            },
+            "val_f1": 0.953715
+        },
+        {
+            "trial": 1,
+            "params": {
+                "iterations": 409,
+                "depth": 4,
+                "learning_rate": 0.09409102723469186,
+                "l2_leaf_reg": 0.040106055140915475,
+                "bagging_temperature": 0.8580687608612669,
+                "random_strength": 3.403321373596102e-06,
+                "random_seed": 42
+            },
+            "val_f1": 0.9541
+        },
+        {
+            "trial": 2,
+            "params": {
+                "iterations": 219,
+                "depth": 6,
+                "learning_rate": 0.1662529182300004,
+                "l2_leaf_reg": 0.012948344626932498,
+                "bagging_temperature": 0.8413365326444393,
+                "random_strength": 0.0006066894226119907,
+                "random_seed": 42
+            },
+            "val_f1": 0.951138
+        },
+        {
+            "trial": 3,
+            "params": {
+                "iterations": 295,
+                "depth": 6,
+                "learning_rate": 0.07322607279697163,
+                "l2_leaf_reg": 1.1925807026874933,
+                "bagging_temperature": 0.928679490503693,
+                "random_strength": 0.0006083862053840249,
+                "random_seed": 42
+            },
+            "val_f1": 0.954111
+        },
+        {
+            "trial": 4,
+            "params": {
+                "iterations": 470,
+                "depth": 5,
+                "learning_rate": 0.01118153973091881,
+                "l2_leaf_reg": 6.9883134170944885,
+                "bagging_temperature": 0.7378216481685478,
+                "random_strength": 1.3601008054630797e-06,
+                "random_seed": 42
+            },
+            "val_f1": 0.944876
+        },
+        {
+            "trial": 5,
+            "params": {
+                "iterations": 271,
+                "depth": 8,
+                "learning_rate": 0.0159001524731601,
+                "l2_leaf_reg": 0.11649579463881377,
+                "bagging_temperature": 1.4251772704202208,
+                "random_strength": 3.569922092977004e-06,
+                "random_seed": 42
+            },
+            "val_f1": 0.950507
+        },
+        {
+            "trial": 6,
+            "params": {
+                "iterations": 260,
+                "depth": 5,
+                "learning_rate": 0.042129525570665544,
+                "l2_leaf_reg": 0.09229429661362,
+                "bagging_temperature": 0.8911640553150706,
+                "random_strength": 0.03009105418075061,
+                "random_seed": 42
+            },
+            "val_f1": 0.948429
+        },
+        {
+            "trial": 7,
+            "params": {
+                "iterations": 277,
+                "depth": 6,
+                "learning_rate": 0.04739027721578571,
+                "l2_leaf_reg": 0.03221396194347901,
+                "bagging_temperature": 1.1627853659299623,
+                "random_strength": 6.102468934831127e-08,
+                "random_seed": 42
+            },
+            "val_f1": 0.953995
+        },
+        {
+            "trial": 8,
+            "params": {
+                "iterations": 418,
+                "depth": 7,
+                "learning_rate": 0.02894817907393481,
+                "l2_leaf_reg": 5.34472866989575,
+                "bagging_temperature": 0.5649133105516047,
+                "random_strength": 4.289472997536848e-09,
+                "random_seed": 42
+            },
+            "val_f1": 0.953132
+        },
+        {
+            "trial": 9,
+            "params": {
+                "iterations": 252,
+                "depth": 6,
+                "learning_rate": 0.21061122787871114,
+                "l2_leaf_reg": 9.881145795322556,
+                "bagging_temperature": 0.8547767626619104,
+                "random_strength": 0.07369801801087014,
+                "random_seed": 42
+            },
+            "val_f1": 0.953945
+        },
+        {
+            "trial": 10,
+            "params": {
+                "iterations": 338,
+                "depth": 9,
+                "learning_rate": 0.10925366704333787,
+                "l2_leaf_reg": 0.7917045186877134,
+                "bagging_temperature": 0.06494186266466817,
+                "random_strength": 3.2052027663658524,
+                "random_seed": 42
+            },
+            "val_f1": 0.955321
+        },
+        {
+            "trial": 11,
+            "params": {
+                "iterations": 328,
+                "depth": 9,
+                "learning_rate": 0.1047636790829642,
+                "l2_leaf_reg": 0.7530023019582525,
+                "bagging_temperature": 0.25605715167645093,
+                "random_strength": 1.765283929094671,
+                "random_seed": 42
+            },
+            "val_f1": 0.954856
+        },
+        {
+            "trial": 12,
+            "params": {
+                "iterations": 342,
+                "depth": 9,
+                "learning_rate": 0.11255727468887095,
+                "l2_leaf_reg": 0.550588398386734,
+                "bagging_temperature": 0.052021781619879914,
+                "random_strength": 8.555555576781524,
+                "random_seed": 42
+            },
+            "val_f1": 0.9571
+        },
+        {
+            "trial": 13,
+            "params": {
+                "iterations": 348,
+                "depth": 9,
+                "learning_rate": 0.11930229923965259,
+                "l2_leaf_reg": 0.36554717112319657,
+                "bagging_temperature": 0.011423177582558536,
+                "random_strength": 4.4011114185373374,
+                "random_seed": 42
+            },
+            "val_f1": 0.952852
+        },
+        {
+            "trial": 14,
+            "params": {
+                "iterations": 362,
+                "depth": 8,
+                "learning_rate": 0.15218972965545471,
+                "l2_leaf_reg": 0.3380510466099897,
+                "bagging_temperature": 0.27612426461878165,
+                "random_strength": 0.11662082507262733,
+                "random_seed": 42
+            },
+            "val_f1": 0.954925
+        },
+        {
+            "trial": 15,
+            "params": {
+                "iterations": 489,
+                "depth": 8,
+                "learning_rate": 0.06542921293424625,
+                "l2_leaf_reg": 2.6387851726180234,
+                "bagging_temperature": 0.007279814803079904,
+                "random_strength": 2.3521103210043375,
+                "random_seed": 42
+            },
+            "val_f1": 0.956166
+        },
+        {
+            "trial": 16,
+            "params": {
+                "iterations": 497,
+                "depth": 8,
+                "learning_rate": 0.06771098607785156,
+                "l2_leaf_reg": 3.2778968310858083,
+                "bagging_temperature": 0.39173476506180915,
+                "random_strength": 0.008955675893582433,
+                "random_seed": 42
+            },
+            "val_f1": 0.956031
+        },
+        {
+            "trial": 17,
+            "params": {
+                "iterations": 587,
+                "depth": 8,
+                "learning_rate": 0.24574792889382724,
+                "l2_leaf_reg": 2.108266775216976,
+                "bagging_temperature": 0.21293645126464902,
+                "random_strength": 0.772446727751522,
+                "random_seed": 42
+            },
+            "val_f1": 0.954913
+        },
+        {
+            "trial": 18,
+            "params": {
+                "iterations": 473,
+                "depth": 7,
+                "learning_rate": 0.029841518456594128,
+                "l2_leaf_reg": 0.14928352113054086,
+                "bagging_temperature": 0.47977627244121923,
+                "random_strength": 9.57192264167525,
+                "random_seed": 42
+            },
+            "val_f1": 0.951511
+        },
+        {
+            "trial": 19,
+            "params": {
+                "iterations": 527,
+                "depth": 9,
+                "learning_rate": 0.06641035550019837,
+                "l2_leaf_reg": 0.5740114569018968,
+                "bagging_temperature": 0.1298805917137569,
+                "random_strength": 0.003189360731216128,
+                "random_seed": 42
+            },
+            "val_f1": 0.954071
+        }
+    ],
+    "model_saved": "backend\\experiments\\accuracy_optimization\\models\\catboost_experimental.cbm"
+}

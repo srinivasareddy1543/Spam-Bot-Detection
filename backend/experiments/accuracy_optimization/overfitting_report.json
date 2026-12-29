@@ -1,0 +1,17 @@
+{
+    "phase": "D.11 Anti-Overfitting",
+    "train_accuracy": 0.997198,
+    "validation_accuracy": 0.997958,
+    "test_accuracy": 0.962827,
+    "cv_accuracy": 0.96013,
+    "cv_fold_scores": [
+        0.965393,
+        0.962149,
+        0.96323,
+        0.952776,
+        0.957102
+    ],
+    "train_test_gap": 0.034372,
+    "POTENTIAL_OVERFITTING": false,
+    "status": "NO_OVERFITTING_DETECTED"
+}

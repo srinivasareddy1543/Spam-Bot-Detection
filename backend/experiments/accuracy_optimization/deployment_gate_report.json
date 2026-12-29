@@ -1,0 +1,7 @@
+{
+    "deployment_approved": false,
+    "failed_conditions": [
+        "False Positive Rate is 0.0268, expected <= 0.0200"
+    ],
+    "status": "REJECTED"
+}

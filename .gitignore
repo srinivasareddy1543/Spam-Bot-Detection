@@ -1,0 +1,133 @@
+# ============================================================
+# SpamBot.ai — Root .gitignore
+# ============================================================
+
+# --- Secrets and environment ---------------------------------
+.env
+.env.local
+.env.production
+*.pem
+*.key
+backend/.env
+
+# --- Python caches & bytecode --------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Python virtual environments -----------------------------
+backend/venv/
+backend/.venv/
+.venv/
+venv/
+env/
+backend/env/
+
+# --- CatBoost training artifacts -----------------------------
+catboost_info/
+backend/catboost_info/
+
+# --- Database files ------------------------------------------
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backend/database/*.db
+backend/database/*.db-wal
+backend/database/*.db-shm
+
+# --- IDE / Editor files --------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Frontend (Node) -----------------------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.eslintcache
+node_modules/
+
+# --- Logs ----------------------------------------------------
+*.log
+backend/live_pipeline/logs/*.log
+storage/logs/
+
+# --- Runtime / debug datasets (generated, not source) --------
+backend/api/datasets/*.json
+backend/datasets/*.json
+!backend/datasets/twitter_actor_input_example.json
+!backend/datasets/twitter_actor_output_example.json
+!backend/api/datasets/twitter_actor_input_example.json
+!backend/api/datasets/twitter_actor_output_example.json
+backend/live_pipeline/*.json
+
+# --- Local test / debug scripts (ad-hoc, not canonical) -----
+backend/test_*.py
+backend/debug_*.py
+*.png
+!frontend/src/assets/*.png
+!storage/reports/assets/*.png
+
+# --- Generated reports (storage, not source) ----------------
+storage/reports/csv/
+storage/reports/pdf/
+backend/package-lock.json
+
+# --- Backup / lock artifacts ---------------------------------
+*.bak
+*.tmp
+
+# --- Large ML model checkpoints & artifacts ------------------
+*.pt
+*.safetensors
+*.pth
+*.bin
+*.ckpt
+backend/models/bert_model/checkpoints/
+backend/models/gnn_model/embeddings/
+
+# --- Large processed / intermediate datasets -----------------
+*.parquet
+backend/datasets/cleaned/
+backend/datasets/processed/
+backend/datasets/features/
+
+# --- Raw training datasets (Cresci, etc.) --------------------
+datasets/cresci-*/
+datasets/zips/
+
+# --- Large CSV datasets anywhere -----------------------------
+**/tweets.csv
+**/followers.csv
+**/friends.csv
+backend/live_pipeline/features_*.csv
+
+# --- Experiment result CSVs ----------------------------------
+backend/experiments/**/results.csv
+backend/experiments/**/*.csv
+!backend/experiments/**/*.py
+!backend/experiments/**/*.ipynb
+!backend/experiments/**/*.md

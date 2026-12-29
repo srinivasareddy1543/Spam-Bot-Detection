@@ -1,0 +1,75 @@
+{
+    "phase": "D.11 Step 6",
+    "results": {
+        "catboost": {
+            "accuracy": 0.962827,
+            "precision": 0.962126,
+            "recall": 0.96203,
+            "f1": 0.961755,
+            "roc_auc": 0.996523
+        },
+        "xgboost": {
+            "accuracy": 0.962827,
+            "precision": 0.961673,
+            "recall": 0.962118,
+            "f1": 0.961668,
+            "roc_auc": 0.996218
+        },
+        "lightgbm": {
+            "accuracy": 0.966095,
+            "precision": 0.965157,
+            "recall": 0.965409,
+            "f1": 0.965125,
+            "roc_auc": 0.996523
+        },
+        "random_forest": {
+            "accuracy": 0.957925,
+            "precision": 0.957085,
+            "recall": 0.956895,
+            "f1": 0.956485,
+            "roc_auc": 0.996188
+        },
+        "weighted_voting_ensemble": {
+            "accuracy": 0.963235,
+            "precision": 0.962301,
+            "recall": 0.962515,
+            "f1": 0.962157,
+            "roc_auc": 0.996703
+        },
+        "stacked_lr_meta": {
+            "accuracy": 0.963644,
+            "precision": 0.962705,
+            "recall": 0.962884,
+            "f1": 0.962615,
+            "roc_auc": 0.994655
+        }
+    },
+    "best_model": "lightgbm",
+    "best_f1": 0.965125,
+    "ranking": [
+        [
+            "lightgbm",
+            0.965125
+        ],
+        [
+            "stacked_lr_meta",
+            0.962615
+        ],
+        [
+            "weighted_voting_ensemble",
+            0.962157
+        ],
+        [
+            "catboost",
+            0.961755
+        ],
+        [
+            "xgboost",
+            0.961668
+        ],
+        [
+            "random_forest",
+            0.956485
+        ]
+    ]
+}

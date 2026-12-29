@@ -1,0 +1,17 @@
+{
+    "phase": "D.11 Step 2",
+    "threshold": 0.85,
+    "redundant_pairs_found": 2,
+    "pairs": [
+        {
+            "feature_a": "punctuation_density",
+            "feature_b": "emoji_density",
+            "correlation": 0.875238
+        },
+        {
+            "feature_a": "avg_tweet_length",
+            "feature_b": "punctuation_density",
+            "correlation": 0.872816
+        }
+    ]
+}

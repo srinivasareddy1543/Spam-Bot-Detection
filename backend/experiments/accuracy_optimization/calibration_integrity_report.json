@@ -1,0 +1,31 @@
+{
+    "success": true,
+    "flagged_issues": [],
+    "test_cases": {
+        "case_1_non_verified": {
+            "raw_prediction": "fake_follower",
+            "raw_confidence": 0.85,
+            "calibrated_display_label": "fake_follower",
+            "display_confidence": 0.85,
+            "analyst_review_status": false,
+            "risk_level": "High Risk \u2014 Fake Follower Detected"
+        },
+        "case_2_whitelisted": {
+            "raw_prediction": "traditional_spambot",
+            "raw_confidence": 0.75,
+            "calibrated_display_label": "LOW CONFIDENCE / NEEDS REVIEW",
+            "display_confidence": 0.3937,
+            "analyst_review_status": true,
+            "risk_level": "Low Risk \u2014 Genuine Account"
+        },
+        "case_3_verified_under_threshold": {
+            "raw_prediction": "fake_follower",
+            "raw_confidence": 0.65,
+            "calibrated_display_label": "LOW CONFIDENCE / NEEDS REVIEW",
+            "display_confidence": 0.4875,
+            "analyst_review_status": true,
+            "risk_level": "Needs Analyst Review"
+        }
+    },
+    "status": "PASS"
+}

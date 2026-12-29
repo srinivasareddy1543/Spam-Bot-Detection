@@ -1,0 +1,202 @@
+{
+    "elonmusk": {
+        "username": "elonmusk",
+        "platform": "twitter",
+        "category": "Genuine",
+        "raw_prediction": "traditional_spambot",
+        "raw_confidence": 0.7177639745562536,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.5383,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "account_age_days",
+                "contribution": 0.39077089262583586
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.28415087902326963
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.2133368020891525
+            }
+        ]
+    },
+    "OpenAI": {
+        "username": "OpenAI",
+        "platform": "twitter",
+        "category": "Organization",
+        "raw_prediction": "traditional_spambot",
+        "raw_confidence": 0.7981919551188631,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.5986,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.19564377361589125
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.11331964763162654
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.10074598666135906
+            }
+        ]
+    },
+    "nasa": {
+        "username": "nasa",
+        "platform": "twitter",
+        "category": "Government",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.9037586973653398,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.6778,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "account_age_days",
+                "contribution": -0.12117874046172027
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.012415842372018754
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": -0.005696022484867894
+            }
+        ]
+    },
+    "github": {
+        "username": "github",
+        "platform": "twitter",
+        "category": "Organization",
+        "raw_prediction": "traditional_spambot",
+        "raw_confidence": 0.5113423411854305,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.3835,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.5432423778940769
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.5019045085099919
+            },
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.2445281235990244
+            }
+        ]
+    },
+    "WhiteHouse": {
+        "username": "WhiteHouse",
+        "platform": "twitter",
+        "category": "Government",
+        "raw_prediction": "genuine_user",
+        "raw_confidence": 0.5510547754067827,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.5511,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.5103113321650584
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.3499332442523629
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": -0.028119429694369983
+            }
+        ]
+    },
+    "cristiano": {
+        "username": "cristiano",
+        "platform": "instagram",
+        "category": "Influencer",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.9151135041868732,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.4804,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.22646739777906227
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": -0.18729871585965013
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.02314951174187283
+            }
+        ]
+    },
+    "humansofny": {
+        "username": "humansofny",
+        "platform": "instagram",
+        "category": "Genuine",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.7403852093523843,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.3887,
+        "risk_level": "Low Risk \u2014 Genuine Account",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": 0.41141013936676335
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": -0.21866230830465183
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": 0.015644475823982654
+            }
+        ]
+    },
+    "natgeo": {
+        "username": "natgeo",
+        "platform": "instagram",
+        "category": "Genuine",
+        "raw_prediction": "fake_follower",
+        "raw_confidence": 0.522704220288587,
+        "calibrated_prediction": "LOW CONFIDENCE / NEEDS REVIEW",
+        "display_confidence": 0.5227,
+        "risk_level": "Needs Analyst Review",
+        "analyst_review_status": true,
+        "top_shap_features": [
+            {
+                "feature": "engagement_ratio",
+                "contribution": -0.2740346189992398
+            },
+            {
+                "feature": "follower_following_ratio",
+                "contribution": -0.11906353984605011
+            },
+            {
+                "feature": "account_age_days",
+                "contribution": 0.013564543390293983
+            }
+        ]
+    }
+}
